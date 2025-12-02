@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manisnya Kue - Toko Kue Online Terbaik (Tata Letak Tabel)</title>
+    <style>
+        /* Gaya dasar */
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Font yang lebih ceria */
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* Pink sangat lembut */
+            color: #4e342e;
+            text-align: center;
+        }
+
+        /* Gaya untuk Tabel Utama (Wadah Seluruh Konten) */
+        .main-table {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        /* Sel Header */
+        .header-cell {
+            background-color: #ffb74d; /* Oranye lembut */
+            color: white;
+            padding: 20px;
+            border-bottom: 5px solid #ff9800;
+        }
+
+        /* Sel Navigasi */
+        .nav-cell {
+            background-color: #a1887f; /* Cokelat sedang */
+            padding: 10px 0;
+        }
+        .nav-cell ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .nav-cell ul li {
+            margin: 0 25px;
+        }
+        .nav-cell ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        .nav-cell ul li a:hover {
+            color: #ffe0b2;
+        }
+
+        /* Sel Hero/Jumbotron */
+        .hero-cell {
+            background-color: #ff8a65; /* Merah muda-oranye cerah */
+            color: white;
+            padding: 40px 20px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        .hero-cell a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e53935; /* Merah */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .hero-cell a:hover {
+            background-color: #c62828;
+        }
+
+        /* Konten Utama */
+        .main-content-cell {
+            background-color: white;
+            padding: 30px;
+        }
+
+        /* Sub-Tabel (untuk Grid Produk) */
+        .product-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 20px;
+            margin-top: 20px;
+        }
+        .product-heading-cell {
+            background-color: #f06292; /* Pink sedang */
+            color: white;
+            padding: 10px;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            border-radius: 8px 8px 0 0;
+        }
+        
+        /* Sel Item Produk */
+        .product-item-cell {
+            background-color: #fff9c4; /* Kuning sangat lembut */
+            border: 2px solid #ffcc80; /* Oranye muda */
+            padding: 15px;
+            border-radius: 10px;
+            vertical-align: top;
+            width: 33.33%; /* Membagi lebar untuk 3 item */
+        }
+        .product-item-cell h3 {
+            color: #43a047; /* Hijau */
+        }
+        .product-item-cell p {
+            font-weight: bold;
+            color: #d84315; /* Merah-oranye gelap */
+        }
+        .product-item-cell button {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* Sel Tentang Kami */
+        .about-us-cell {
+            background-color: #e0f2f1; /* Biru kehijauan lembut */
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            border: 1px solid #b2dfdb;
+        }
+        .about-us-cell h2 {
+            color: #00897b; /* Hijau kebiruan */
+        }
+
+        /* Sel Footer */
+        .footer-cell {
+            background-color: #4e342e; /* Cokelat sangat tua */
+            color: white;
+            padding: 15px;
+            font-size: 0.9em;
+            border-top: 5px solid #8d6e63;
+        }
+    </style>
+</head>
+<body>
+
+    <table width="82%" class="main-table">
+<tr>
+            <td class="header-cell">
+                <h1>🍰 Manisnya Kue 🎂</h1>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="nav-cell">
+                <nav>
+                    <ul>
+                        <li>
+                          <div align="center"><a href="index.html">Home</a><a href="Semua product.html"> Semua Produk</a>  <a href="kontak.html"> Kontak</a></div>
+                        </li>
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="hero-cell">
+                <h1>Rayakan Setiap Momen dengan Kue Terbaik Kami! </h1>
+                <p>Pesan kue lezat, segar, dan dibuat dengan penuh cinta. Siap antar ke pintu Anda.</p>
+                <a href="Semua product.html">Lihat Koleksi Kue Sekarang!</a>            </td>
+        </tr>
+
+        <tr>
+            <td class="main-content-cell">
+                
+                <table class="product-table">
+                    <tr>
+                        <td colspan="3" class="product-heading-cell">
+                            <h2>✨ Kue Unggulan Kami ✨</h2>
+                        </td>
+                    </tr>
+                    <tr class="product-row">
+                        <td class="product-item-cell">
+                            
+                            <h3>Kue Cokelat Klasik</h3>
+                            <p>Harga: Rp 150.000</p>
+                            <p>Kue cokelat legendaris dengan lapisan ganache kaya.</p>
+                            <button>Beli Sekarang</button>
+                        </td>
+                        
+                        <td class="product-item-cell">
+                            
+                            <h3>Red Velvet Cream Cheese</h3>
+                            <p>Harga: Rp 180.000</p>
+                            <p>Tekstur lembut dengan cream cheese frosting yang asam manis.</p>
+                            <button>Beli Sekarang</button>
+                        </td>
+                        
+                        <td class="product-item-cell">
+                            
+                            <h3>Tart Buah Segar</h3>
+                            <p>Harga: Rp 165.000</p>
+                            <p>Kulit pastry renyah diisi krim vanila dan buah-buahan musiman.</p>
+                            <button>Beli Sekarang</button>
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="about-us-cell">
+                    <h2>Tentang Kami</h2>
+                    <p>Manisnya Kue berkomitmen untuk menyediakan kue dengan bahan-bahan terbaik dan rasa yang tak terlupakan. Kami percaya setiap gigitan membawa kebahagiaan.</p>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="footer-cell">
+                <p>&copy; 2025 Manisnya Kue. Semua Hak Dilindungi. | Dibuat dengan cinta dan kebahagiaan! ❤️</p>
+          </td>
+      </tr>
+</table>
+
+</body>
+</html>

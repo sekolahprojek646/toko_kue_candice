@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak Kami - Manisnya Kue (Tata Letak Tabel)</title>
+    <style>
+        /* Gaya dasar */
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Font ceria */
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* Pink sangat lembut */
+            color: #4e342e;
+            text-align: center;
+        }
+
+        /* Gaya untuk Tabel Utama (Wadah Seluruh Konten) */
+        .main-table {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            overflow: hidden;
+            background-color: white; /* Latar belakang konten utama */
+        }
+
+        /* Sel Header */
+        .header-cell {
+            background-color: #ffb74d; /* Oranye lembut */
+            color: white;
+            padding: 20px;
+            border-bottom: 5px solid #ff9800;
+        }
+
+        /* Sel Navigasi */
+        .nav-cell {
+            background-color: #a1887f; /* Cokelat sedang */
+            padding: 10px 0;
+        }
+        .nav-cell ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .nav-cell ul li {
+            margin: 0 25px;
+        }
+        .nav-cell ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        .nav-cell ul li a:hover {
+            color: #ffe0b2;
+        }
+
+        /* Sel Konten Utama */
+        .main-content-cell {
+            padding: 30px;
+            text-align: center;
+        }
+        .main-content-cell h1 {
+            color: #4e342e;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            margin-bottom: 40px;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* --- Gaya Spesifik Halaman Kontak --- */
+
+        .contact-table {
+            width: 80%; /* Atur lebar agar konten terlihat rapi di tengah */
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            border-collapse: collapse;
+            text-align: left;
+            border: 2px solid #ff8a65;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-table td {
+            padding: 15px;
+            border-bottom: 1px dashed #ffb74d;
+        }
+
+        .contact-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .contact-label {
+            width: 30%;
+            font-weight: bold;
+            background-color: #fff9c4; /* Kuning sangat lembut */
+            color: #d84315; /* Merah-oranye gelap */
+            vertical-align: top;
+        }
+        
+        .contact-info a {
+            color: #43a047; /* Hijau */
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: #ff9800; /* Oranye lembut */
+        }
+        
+        .map-cell {
+            padding: 20px 15px;
+            background-color: #fce4ec; /* Pink sangat lembut untuk latar belakang peta */
+            text-align: center;
+        }
+        
+        .map-cell h3 {
+            color: #4e342e;
+            margin-top: 0;
+        }
+        
+        /* Sel Footer */
+        .footer-cell {
+            background-color: #4e342e;
+            color: white; /* Mengubah warna teks footer menjadi putih agar kontras */
+            padding: 15px;
+            font-size: 0.9em;
+            border-top: 5px solid #8d6e63;
+        }
+    </style>
+</head>
+<body>
+
+    <table width="84%" class="main-table">
+        <tr>
+            <td class="header-cell">
+                <h1>🍰 Manisnya Kue 🎂</h1>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="nav-cell">
+                <nav>
+                    <ul>
+                        <li>
+                          <div align="center"><a href="index.html">Home </a><a href="Semua product.html">Semua Produk </a><a href="kontak.html">Kontak</a></div>
+                        </li>
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="main-content-cell">
+                <h1>💌 Hubungi Kami 📞</h1>
+                <p class="subtitle">Kami siap melayani semua pertanyaan dan pesanan spesial Anda!</p>
+
+  <table class="contact-table">
+                    <tr>
+                        <td colspan="2" class="category-header-cell" style="text-align: center; border-radius: 8px 8px 0 0;">
+                            Detail Kontak Utama
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="contact-label">Telepon & WhatsApp</td>
+                        <td class="contact-info">
+                            +62 812-3456-7890                        </td>
+        </tr>
+                    <tr>
+                        <td class="contact-label">Instagram</td>
+                        <td class="contact-info">
+                            manisnya_kueofc                        </td>
+        </tr>
+                    <tr>
+                        <td class="contact-label">Alamat Toko</td>
+                        <td class="contact-info">
+                            Jl. Kue Manis No. 18, Kota Bahagia, 14045
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="contact-label">Jam Operasional</td>
+                        <td class="contact-info">
+                            Senin - Sabtu: 09:00 - 20:00 WIB <br> Minggu/Hari Libur: Tutup
+                        </td>
+                    </tr>
+                    <tr>
+                      <td height="54" colspan="2" class="map-cell"><p>Punya ide keren atau saran untuk kami? </p>
+                      <p>Jangan ragu untuk menuliskannya di sini! Kami tunggu, ya.</p></td>
+</tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="footer-cell">
+                <p>&copy; 2025 Manisnya Kue. Semua Hak Dilindungi. | Dibuat dengan cinta dan kebahagiaan! ❤️</p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

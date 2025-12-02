@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semua Produk - Manisnya Kue (Tata Letak Tabel)</title>
+    <style>
+        /* Gaya dasar */
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Font ceria */
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* Pink sangat lembut */
+            color: #4e342e;
+            text-align: center;
+        }
+
+        /* Gaya untuk Tabel Utama (Wadah Seluruh Konten) */
+        .main-table {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            overflow: hidden;
+            background-color: white; /* Latar belakang konten utama */
+        }
+
+        /* Sel Header */
+        .header-cell {
+            background-color: #ffb74d; /* Oranye lembut */
+            color: white;
+            padding: 20px;
+            border-bottom: 5px solid #ff9800;
+        }
+
+        /* Sel Navigasi */
+        .nav-cell {
+            background-color: #a1887f; /* Cokelat sedang */
+            padding: 10px 0;
+        }
+        .nav-cell ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .nav-cell ul li {
+            margin: 0 25px;
+        }
+        .nav-cell ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        .nav-cell ul li a:hover {
+            color: #ffe0b2;
+        }
+
+        /* Sel Konten Utama */
+        .main-content-cell {
+            padding: 30px;
+            text-align: center;
+        }
+        .main-content-cell h1 {
+            color: #4e342e;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            margin-bottom: 40px;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* Sub-Tabel untuk Kategori */
+        .category-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+        .category-header-cell {
+            background-color: #ff8a65; /* Merah muda-oranye cerah */
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.8em;
+            border-radius: 8px 8px 0 0;
+            border-bottom: 3px solid #ff5722;
+        }
+        
+        /* Sub-Sub-Tabel untuk Grid Produk (Menggantikan Grid CSS) */
+        .product-grid-table {
+            width: 100%;
+            /* Atur border-spacing untuk menciptakan "gap" grid */
+            border-collapse: separate;
+            border-spacing: 20px 20px; 
+            margin-top: 10px;
+        }
+        /* Sel Item Produk */
+        .product-item-cell {
+            width: 25%; /* Membagi lebar untuk 4 kolom */
+            vertical-align: top;
+            padding: 0;
+        }
+        
+        .product-item-content {
+            background-color: #fff9c4; /* Kuning sangat lembut */
+            border: 2px solid #ffcc80; 
+            padding: 15px;
+            border-radius: 10px;
+            /* Tambahkan min-height agar sel seragam tingginya */
+            min-height: 150px; 
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex; /* Gunakan flexbox untuk mengatur konten vertikal */
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        /* Hapus gaya untuk gambar karena gambar dihapus */
+        
+        .product-item-content h3 {
+            color: #43a047; /* Hijau */
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        .price {
+            font-weight: bold;
+            color: #d84315; /* Merah-oranye gelap */
+            font-size: 1.4em;
+            display: block;
+        }
+        .unit {
+            font-size: 0.9em;
+            color: #8d6e63;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* Tombol Beli (BUY BUTTON) */
+        .buy-button {
+            display: block;
+            width: 85%;
+            padding: 8px 10px; 
+            background-color: #ff9800; 
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            margin-top: auto; /* Mendorong tombol ke bawah */
+            font-weight: bold;
+            font-size: 0.9em; /* Ukuran yang lebih kecil untuk kerapihan */
+            transition: background-color 0.3s;
+        }
+        .buy-button:hover {
+            background-color: #f57c00;
+        }
+
+        /* Sel Footer */
+        .footer-cell {
+            background-color: #4e342e; 
+            color: white; /* Mengubah warna teks footer menjadi putih agar kontras */
+            padding: 15px;
+            font-size: 0.9em;
+            border-top: 5px solid #8d6e63;
+        }
+
+    </style>
+</head>
+<body>
+
+    <table width="84%" class="main-table">
+<tr>
+            <td class="header-cell">
+                <h1>🍰 Manisnya Kue 🎂</h1>
+    </td>
+      </tr>
+
+        <tr>
+            <td class="nav-cell">
+                <nav>
+                    <ul>
+                        <li>
+                            <div align="center"><a href="index.html">Home </a><a href="Semua product.html"> Semua Produk </a><a href="kontak.html">Kontak</a></div>
+                      </li>
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="main-content-cell">
+                <h1>🧁 Katalog Semua Produk 🍰</h1>
+                <p class="subtitle">Temukan berbagai pilihan hidangan lezat, dari roti harian hingga kue spesial untuk setiap perayaan Anda.</p>
+
+                <table class="category-table">
+                    <tr>
+                        <td colspan="4" class="category-header-cell">
+                            <h2>🥐 Roti Harian & Pastry</h2>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="4">
+                            <table class="product-grid-table">
+                                <tr>
+                                    <td width="25%" class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                              <h3>Coffee Bun</h3>
+                                                <span class="price">Rp 11.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                          <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                              <td width="27%" class="product-item-cell">
+                                  <div class="product-item-content">
+                                            <div>
+                                              <h3>Donat Keju & Meses</h3>
+                                                <span class="price">Rp 11.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                        <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                              <td width="23%" class="product-item-cell">
+                                  <div class="product-item-content">
+                                            <div>
+                                              <h3>Croissant Almond Butter</h3>
+                                                <span class="price">Rp 25.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                      <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                  </div>
+                                    </td>
+                              <td width="25%" class="product-item-cell">
+                                  <div class="product-item-content">
+                                            <div>
+                                              <h3>Cinnamon Rolls Cream Cheese</h3>
+                                                <span class="price">Rp 22.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                              </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Roti Cokelat Keju Meleleh</h3>
+                                                <span class="price">Rp 12.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Roti Abon Pedas</h3>
+                                                <span class="price">Rp 14.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Pizza Roti Mini</h3>
+                                                <span class="price">Rp 15.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Roti Garlic Cheese</h3>
+                                                <span class="price">Rp 40.000</span>
+                                                <span class="unit">/ loaf</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Roti Tawar Gandum Utuh</h3>
+                                                <span class="price">Rp 30.000</span>
+                                                <span class="unit">/ loaf</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell"></td>
+                                    <td class="product-item-cell"></td>
+                                    <td class="product-item-cell"></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="category-table">
+                    <tr>
+                        <td colspan="4" class="category-header-cell">
+                            <h2>🍪 Kue Kering & Camilan</h2>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="4">
+                            <table class="product-grid-table">
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Macarons</h3>
+                                                <span class="price">Rp 105.000</span>
+                                                <span class="unit">/ Box of 6</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Risol Mayo Jumbo</h3>
+                                                <span class="price">Rp 35.000</span>
+                                                <span class="unit">/ Box of 5</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Apple Pie Mini</h3>
+                                                <span class="price">Rp 43.000</span>
+                                                <span class="unit">/ 4 pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Soft Baked Cookies</h3>
+                                                <span class="price">Rp 55.000</span>
+                                                <span class="unit">/ 4 pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Putri Salju Keju Spesial</h3>
+                                                <span class="price">Rp 100.000</span>
+                                                <span class="unit">/ Toples 500gr</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Sagu Keju Crispy</h3>
+                                                <span class="price">Rp 105.000</span>
+                                                <span class="unit">/ Toples 500gr</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Bolu Gulung Cokelat/Keju</h3>
+                                                <span class="price">Rp 57.000</span>
+                                                <span class="unit">/ pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Nastar/Kue Keju</h3>
+                                                <span class="price">Rp 120.000</span>
+                                                <span class="unit">/ berat 500gr</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Kastengel Edam</h3>
+                                                <span class="price">Rp 135.000</span>
+                                                <span class="unit">/ berat 500gr</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Pisang Bolen Cokelat Keju</h3>
+                                                <span class="price">Rp 75.000</span>
+                                                <span class="unit">/ 8 pcs</span>
+                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>
+                                        </div>
+                                    </td>
+                                    <td class="product-item-cell"></td>
+                                    <td class="product-item-cell"></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="category-table">
+                    <tr>
+                        <td colspan="4" class="category-header-cell">
+                            <h2>🎂 Kue Ulang Tahun & Spesial</h2>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="4">
+                            <table class="product-grid-table">
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Black Forest Klasik</h3>
+                                                <span class="price">Rp 300.000</span>
+                                                <span class="unit">/ diameter 20cm</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Tiramisu Italia</h3>
+                                                <span class="price">Rp 250.000</span>
+                                                <span class="unit">/ kotak</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Kue Cokelat Klasik</h3>
+                                                <span class="price">Rp 150.000</span> 
+                                                <span class="unit">/ kotak</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Red Velvet Cream Cheese</h3>
+                                                <span class="price">Rp 180.000</span> 
+                                                <span class="unit">/ kotak</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Mocca Nougat Cake</h3>
+                                                <span class="price">Rp 310.000</span>
+                                                <span class="unit">/ Diameter 20cm</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Fudgy Brownies Signature</h3>
+                                                <span class="price">Rp 140.000</span>
+                                                <span class="unit">/ 20 cm x 20 cm</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Red Velvet Classic</h3>
+                                                <span class="price">Rp 325.000</span>
+                                                <span class="unit">/ Diameter 20cm</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Black Forest Ultimate</h3>
+                                                <span class="price">Rp 350.000</span>
+                                                <span class="unit">/ Diameter 20cm</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Cupcake Box of 6</h3>
+                                                <span class="price">Rp 120.000</span>
+                                                <span class="unit">/ box</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell">
+                                        <div class="product-item-content">
+                                            <div>
+                                                <h3>Lapis Legit</h3>
+                                                <span class="price">Rp 215.000</span>
+                                                <span class="unit">/ ukuran kecil</span>                                            </div>
+                                            <a href="#order" class="buy-button">Pesan Sekarang</a>                                        </div>                                    </td>
+                                    <td class="product-item-cell"></td>
+                                    <td class="product-item-cell"></td>
+                                </tr>
+                            </table>
+                      </td>
+                    </tr>
+                </table>
+
+            </td>
+        </tr>
+
+        <tr>
+            <td class="footer-cell">
+                <p>&copy; 2025 Manisnya Kue. Semua Hak Dilindungi. | Dibuat dengan cinta dan kebahagiaan! ❤️</p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
